@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+data/speakpro.db
+data/audio/*.mp3
+data/audio/*.wav
